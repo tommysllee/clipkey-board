@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "576410921553",
+    "project_id": "clipkey-28563",
+    "storage_bucket": "clipkey-28563.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576410921553:android:f61ae69346af8c34182670",
+        "android_client_info": {
+          "package_name": "com.tsl.clipkey"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "576410921553-j5nsqh50bnn94911qtpbci098np885au.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tsl.clipkey",
+            "certificate_hash": "0da44b57dafffd6cf900343970ff95eb745e59bb"
+          }
+        },
+        {
+          "client_id": "576410921553-itcfkm00mkub0r09bg49kpqcniooegh3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClPeSmrnKL-2d-hnmnKgDKwuwzdLUFGfw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "576410921553-itcfkm00mkub0r09bg49kpqcniooegh3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

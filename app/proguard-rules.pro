@@ -1,0 +1,11 @@
+-keep class com.tsl.clipkey.** { *; }
+-keep class com.google.firebase.** { *; }
+-keep class com.google.android.gms.** { *; }
+-keepattributes Signature, *Annotation*, InnerClasses, EnclosingMethod
+-dontwarn com.google.firebase.**
+-dontwarn com.google.android.gms.**
+-dontwarn io.grpc.**
+-dontwarn okhttp3.**
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
